@@ -12,3 +12,6 @@
 ## Screenshots
 
 ## Evaluation
+Some of the ways in which this app could have been improved include the following:
+
+* if 
