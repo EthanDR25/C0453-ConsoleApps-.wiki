@@ -14,4 +14,8 @@
 ## Evaluation
 Some of the ways in which this app could have been improved include the following:
 
-* if 
+* if a web version was made
+* refactoring some of the code
+* using strings for the game choices instead of enumerations
+* ending the game as soon as a specific score has been reached for either the player or the computer.
+* 
