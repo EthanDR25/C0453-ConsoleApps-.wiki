@@ -1,4 +1,4 @@
-# App 5
+# App 5 - RPS Game
 
 ## Class Diagram
 ![](https://github.com/EthanDR25/C0453-ConsoleApps-/blob/6891482ec408f3ea316e5f5d52686c82a65d14a7/ConsoleAppProject/RPS%20Game%20Class%20Diagram.jpg)
