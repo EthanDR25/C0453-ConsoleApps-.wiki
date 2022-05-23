@@ -8,7 +8,7 @@
 ## Use Case Descriptions
 * The player will be given the option to choose between rock, paper or scissors.
 * The computer will then randomly select between rock, paper or scissors and their choice will be displayed.
-* The score will then be displayed and updated as well as a prompt asking the player if they would like to quit.
+* The score for the player and the computer will then be displayed and updated.
 
 ## Screenshots
 
@@ -18,12 +18,15 @@
 
 [Human: Rock | Computer: Paper](https://github.com/EthanDR25/C0453-ConsoleApps-/blob/d990ad6e6e5d5f75b2affe2fd617d23e733de02d/ConsoleAppProject/App06/Rock(Human)%20vs%20Paper(Computer).jpg)
 
+[Human: Paper | Computer: Scissors](https://github.com/EthanDR25/C0453-ConsoleApps-/blob/d990ad6e6e5d5f75b2affe2fd617d23e733de02d/ConsoleAppProject/App06/Paper(Human)%20vs%20%20Scissors%20(Computer).jpg)
+
+[Human: Rock | Computer: Scissors](https://github.com/EthanDR25/C0453-ConsoleApps-/blob/d990ad6e6e5d5f75b2affe2fd617d23e733de02d/ConsoleAppProject/App06/Rock(Human)%20vs%20Scissors(Computer).jpg)
 
 ## Evaluation
 Some of the ways in which this app could have been improved include the following:
 
 * if a web version was made
 * refactoring some of the code
-* using strings for the game choices instead of enumerations
+* using a string array for the game choices
 * ending the game as soon as a specific score has been reached for either the player or the computer
 * having the player select either rock, paper or scissors according to the number that they have entered
