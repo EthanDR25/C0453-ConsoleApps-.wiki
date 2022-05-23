@@ -13,6 +13,12 @@
 ## Screenshots
 
 [Start](https://github.com/EthanDR25/C0453-ConsoleApps-/blob/d8f6b89c7b885dfefb2eb4266c6160a38622f227/ConsoleAppProject/App06/App%205%20Start.jpg)
+
+[Human: Paper | Computer: Rock ](https://github.com/EthanDR25/C0453-ConsoleApps-/blob/d990ad6e6e5d5f75b2affe2fd617d23e733de02d/ConsoleAppProject/App06/Paper(Human)%20vs%20Rock%20(Computer).jpg)
+
+[Human: Rock | Computer: Paper](https://github.com/EthanDR25/C0453-ConsoleApps-/blob/d990ad6e6e5d5f75b2affe2fd617d23e733de02d/ConsoleAppProject/App06/Rock(Human)%20vs%20Paper(Computer).jpg)
+
+
 ## Evaluation
 Some of the ways in which this app could have been improved include the following:
 
