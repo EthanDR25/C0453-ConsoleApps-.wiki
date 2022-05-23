@@ -27,6 +27,6 @@ Some of the ways in which this app could have been improved include the followin
 
 * if a web version was made
 * refactoring some of the code
-* using a string array for the game choices
+* using a string array for the game choices instead of an enumeration
 * ending the game as soon as a specific score has been reached for either the player or the computer
 * having the player select either rock, paper or scissors according to the number that they have entered
