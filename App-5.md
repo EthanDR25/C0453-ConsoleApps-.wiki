@@ -1,6 +1,7 @@
 # App 5
 
 ## Class Diagram
+![](https://github.com/EthanDR25/C0453-ConsoleApps-/blob/6891482ec408f3ea316e5f5d52686c82a65d14a7/ConsoleAppProject/RPS%20Game%20Class%20Diagram.jpg)
 
 ## Use Case Diagram
 ![](https://github.com/EthanDR25/C0453-ConsoleApps-/blob/1536310c866f09157cbc56499684fce301919626/ConsoleAppProject/App06/App%205%20Use%20Case%20Diagram.jpg)
